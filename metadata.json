@@ -1,0 +1,5 @@
+{
+  "name": "AgriIntel: AI Agricultural Platform",
+  "description": "A production-grade AI-powered platform for farmers featuring disease detection, advisory chatbot, weather insights, and market monitoring.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"]
+}
